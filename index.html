@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nonomagie Pro</title>
+<meta name="claude:search" content="Site vitrine éditorial d'une conciergerie et d'un service de ménage pour locations courte durée sur Airbnb et Booking. Grand titre serif, photo de chambre avec une affichette de porte d'hôtel qui se balance, carte des prestations façon room service, formules en porte-clés d'hôtel et grand numéro de téléphone. Papier crème, encre noire, filets dorés.">
+<meta name="description" content="Nonomagie Pro, conciergerie et ménage pour vos locations Airbnb et Booking. Ménage, check-in, réservations, linge inclus. 07 69 46 04 42.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Great+Vibes&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: un palace de quartier — chic, chaleureux, un peu joueur
+   IDEA: les objets d'un hôtel : l'affichette de porte, la carte du room service, le porte-clés
+   PICTURE: une chambre crème et dorée, avec une affichette « Chambre prête » qui se balance
+   COLOUR/TYPE: papier crème, encre noire, or en filets ; Instrument Serif géant + Manrope
+   LAYOUT: grand nom pleine largeur, bandeau défilant, carte des prestations, numéro géant */
+:root{color-scheme:light dark;--bg:light-dark(#efe8dc,#15120f);--ink:light-dark(#161310,#efe6d6);--soft:light-dark(#6b604f,#a89c88);--rule:light-dark(#cdbd9f,#4a3f31);--gold:#b8914f;--paper:light-dark(#f7f2e9,#1d1915)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;margin:0;line-height:1;text-wrap:balance}
+h2{font-size:clamp(40px,6vw,76px)}
+.pad{padding-inline:max(5vw,18px)}.wrap{max-width:1240px;margin:0 auto}
+a{color:inherit}a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.kicker{font-size:14px;color:var(--soft);display:flex;align-items:center;gap:12px}.kicker::before{content:"";width:36px;height:1px;background:var(--gold)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;border-bottom:1px solid var(--rule);font-size:15px}
+.top .brand{font:24px "Instrument Serif",serif;text-decoration:none}.top .brand i{color:var(--gold)}
+.top nav{display:flex;gap:26px}.top nav a{text-decoration:none;color:var(--soft)}.top nav a:hover{color:var(--ink)}
+.top .tel{font-weight:700;text-decoration:none;border-bottom:1.5px solid var(--gold);padding-bottom:2px;white-space:nowrap}
+@media(max-width:760px){.top nav{display:none}}
+</style>
+<div class="pad"><div class="wrap top">
+  <a class="brand" href="#top">Nonomagie <i>Pro</i></a>
+  <nav><a href="#carte">Prestations</a><a href="#formules">Formules</a><a href="#contact">Contact</a></nav>
+  <a class="tel" href="tel:+33769460442">07 69 46 04 42</a>
+</div></div>
+
+<style>
+.hero{padding-top:clamp(24px,4vw,48px)}
+.name{font-size:clamp(40px,16.8vw,240px);letter-spacing:-.03em;line-height:.82;margin-left:-.04em;white-space:nowrap}
+.name i{color:var(--gold)}
+.sign{font:clamp(30px,4vw,48px) "Great Vibes",cursive;color:var(--gold);margin:8px 0 0 .2em}
+.stage{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:clamp(24px,4vw,64px);align-items:end;margin-top:clamp(20px,3vw,40px)}
+.intro p{font-size:clamp(18px,1.6vw,21px);margin:18px 0 26px;max-width:24em}
+.go{display:inline-flex;align-items:center;gap:14px;background:var(--ink);color:var(--bg);text-decoration:none;padding:16px 26px;font-weight:700;min-height:52px}
+.go span{transition:transform .3s}.go:hover span{transform:translateX(6px)}
+.photo{position:relative;border-radius:999px 999px 0 0;overflow:hidden;aspect-ratio:16/10;box-shadow:0 30px 60px -30px #000a}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 70%;display:block;filter:sepia(.08) contrast(1.03)}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,#16131055)}
+.frame{position:relative}
+.hanger{position:absolute;top:-34px;right:clamp(14px,7%,80px);width:clamp(118px,14vw,160px);transform-origin:50% 22px;animation:swing 4.5s ease-in-out infinite;z-index:2;filter:drop-shadow(0 14px 14px #0006)}
+@keyframes swing{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(6deg)}}
+.hanger .card{background:#161310;color:#efe6d6;border-radius:12px;padding:58px 14px 18px;text-align:center;position:relative;border:1px solid #b8914f88}
+.hanger .card::before{content:"";position:absolute;top:14px;left:50%;width:34px;height:34px;margin-left:-17px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 1px #b8914f88}
+.hanger b{display:block;font:italic clamp(24px,2.6vw,30px)/1 "Instrument Serif",serif;color:#e7c98c}
+.hanger small{display:block;font-size:11.5px;line-height:1.5;margin-top:10px;color:#bfb29b}
+@media(max-width:820px){.stage{grid-template-columns:1fr}.frame{order:-1;margin-top:40px}}
+</style>
+<header class="pad hero" id="top"><div class="wrap">
+  <h1 class="name">Nonomagie <i>Pro</i></h1>
+  <div class="sign">Conciergerie &amp; Ménage</div>
+  <div class="stage">
+    <div class="intro">
+      <div class="kicker">Locations courte durée · Airbnb &amp; Booking</div>
+      <p>Vos voyageurs arrivent, tout est prêt. Ménage, accueil, réservations, linge : je m'occupe de votre logement comme d'une chambre d'hôtel.</p>
+      <a class="go" href="tel:+33769460442">Appeler le 07 69 46 04 42 <span>→</span></a>
+    </div>
+    <div class="frame">
+      <div class="hanger" aria-hidden="true"><div class="card"><b>Chambre prête</b><small>Ménage fait<br>Linge changé<br>Café rempli</small></div></div>
+      <div class="photo"><img src="hero.jpg" alt="Chambre préparée : lit blanc, tête de lit capitonnée, lampes dorées"></div>
+    </div>
+  </div>
+</div></header>
+
+<style>
+.marquee{background:#161310;color:#efe6d6;overflow:hidden;margin-top:clamp(48px,6vw,80px);border-block:1px solid var(--gold)}
+.track{display:flex;width:max-content;animation:slide 32s linear infinite}
+.track span{font:italic clamp(26px,3.4vw,40px)/1 "Instrument Serif",serif;padding:20px 0;white-space:nowrap}
+.track span::after{content:"✦";font-style:normal;color:var(--gold);font-size:.55em;margin:0 .9em;vertical-align:.25em}
+@keyframes slide{to{transform:translateX(-50%)}}
+</style>
+<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<style>
+.carte{padding-block:clamp(64px,9vw,120px)}
+.carte-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.carte-head p{max-width:26em;color:var(--soft);margin:0}
+.menu{list-style:none;padding:0;margin:0;border-top:1px solid var(--ink)}
+.menu li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;padding:22px 0;border-bottom:1px solid var(--rule);transition:padding .3s}
+.menu li:hover{padding-left:14px}
+.menu h3{font-size:clamp(28px,3.4vw,42px);display:flex;align-items:baseline;gap:14px}
+.menu h3::after{content:"";flex:1;border-bottom:1.5px dotted var(--rule);transform:translateY(-6px);min-width:24px}
+.menu .tag{align-self:center;font-size:13px;font-weight:700;border:1px solid var(--gold);color:var(--gold);padding:5px 12px;border-radius:999px;white-space:nowrap}
+.menu p{grid-column:1/-1;margin:0;color:var(--soft);max-width:46em}
+@media(max-width:600px){.menu h3::after{display:none}}
+</style>
+<section class="pad carte" id="carte"><div class="wrap">
+  <div class="carte-head"><div><div class="kicker">La carte</div><h2>Prestations</h2></div><p>Comme au room service : vous choisissez ce qu'il vous faut, ou vous me confiez tout.</p></div>
+  <ul class="menu" id="menu"></ul>
+</div></section>
+
+<style>
+.gal{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr) minmax(0,1fr);gap:clamp(12px,2vw,24px);padding-bottom:clamp(64px,9vw,120px);align-items:end}
+.gal figure{margin:0}.gal img{width:100%;display:block;object-fit:cover;filter:sepia(.08) contrast(1.03)}
+.gal figure:nth-child(1) img{aspect-ratio:3/4;border-radius:999px 999px 0 0}
+.gal figure:nth-child(2) img{aspect-ratio:4/3}
+.gal figure:nth-child(3) img{aspect-ratio:1;object-position:30% 50%;border-radius:0 0 0 160px}
+.gal figcaption{font:italic clamp(22px,2.2vw,28px)/1.1 "Instrument Serif",serif;margin-top:12px;display:flex;gap:10px;align-items:baseline}
+.gal figcaption::before{content:"✦";font-style:normal;font-size:.5em;color:var(--gold)}
+@media(max-width:700px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.gal figure:nth-child(2){grid-column:1/-1;order:-1}}
+</style>
+<div class="pad"><div class="wrap gal">
+  <figure><img src="linge.jpg" alt="Serviettes propres pliées sur un tabouret" loading="lazy"><figcaption>Linge frais</figcaption></figure>
+  <figure><img src="chambre2.jpg" alt="Chambre lumineuse et rangée, lit fait" loading="lazy"><figcaption>Logement prêt à accueillir</figcaption></figure>
+  <figure><img src="cles.jpg" alt="Main tenant un trousseau de clés" loading="lazy"><figcaption>Remise des clés</figcaption></figure>
+</div></div>
+
+<style>
+.formules{background:var(--paper);border-block:1px solid var(--rule);padding-block:clamp(64px,9vw,120px)}
+.keys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,80px);margin-top:48px;align-items:start}
+.key{position:relative;padding:64px clamp(22px,3vw,40px) 34px;border-radius:120px 120px 22px 22px;background:var(--bg);border:1px solid var(--rule);transform:rotate(-2deg);transition:transform .4s}
+.key:nth-child(2){transform:rotate(2deg);background:#161310;color:#efe6d6;border-color:var(--gold)}
+.key:hover{transform:rotate(0)}
+.key::before{content:"";position:absolute;top:20px;left:50%;width:26px;height:26px;margin-left:-13px;border-radius:50%;border:1.5px solid var(--gold)}
+.key .n{text-align:center;font:italic 15px "Instrument Serif",serif;color:var(--gold);letter-spacing:.04em}
+.key h3{text-align:center;font-size:clamp(36px,4.4vw,54px);margin:6px 0 10px}
+.key>p{text-align:center;margin:0 auto 22px;max-width:22em;opacity:.75}
+.key ul{list-style:none;padding:20px 0 0;margin:0;border-top:1px dashed currentColor;display:grid;gap:8px}
+.key li::before{content:"— ";color:var(--gold)}
+.key .devis{display:block;text-align:center;margin-top:24px;font-weight:700;text-decoration:none;border-bottom:1.5px solid var(--gold);width:max-content;margin-inline:auto;padding-bottom:2px}
+@media(max-width:760px){.keys{grid-template-columns:1fr}.key,.key:nth-child(2){transform:none}}
+</style>
+<section class="pad formules" id="formules"><div class="wrap">
+  <div class="kicker">Deux façons de travailler ensemble</div><h2>Formules</h2>
+  <div class="keys">
+    <div class="key"><div class="n">Clé n°1</div><h3>À la carte</h3><p>Vous gérez vos annonces, j'interviens quand vous en avez besoin.</p>
+      <ul><li>Ménage et préparation</li><li>Linge de maison fourni</li><li>Check-in ou check-out ponctuel</li><li>Réassort des consommables</li></ul>
+      <a class="devis" href="tel:+33769460442">Demander un devis</a></div>
+    <div class="key"><div class="n">Clé n°2</div><h3>Gestion complète</h3><p>Je m'occupe de tout, vous profitez des revenus.</p>
+      <ul><li>Réservations Airbnb &amp; Booking</li><li>Accueil et départ des voyageurs</li><li>Ménage pro et linge inclus</li><li>Café, thé, produits d'accueil</li></ul>
+      <a class="devis" href="tel:+33769460442">Demander un devis</a></div>
+  </div>
+</div></section>
+
+<style>
+.promesse{padding-block:clamp(64px,9vw,120px)}
+.promesse p{font:clamp(32px,5vw,64px)/1.12 "Instrument Serif",serif;margin:18px 0 0;max-width:18em;text-wrap:balance}
+.promesse em{color:var(--gold)}
+</style>
+<section class="pad promesse"><div class="wrap">
+  <div class="kicker">Ce que je vous promets</div>
+  <p>Une gestion <em>à la carte ou complète</em>, de la <em>réactivité</em>, du <em>sérieux</em> et des prestations <em>sur mesure</em>. Votre logement, traité comme le mien.</p>
+</div></section>
+
+<style>
+.contact{background:#161310;color:#efe6d6;padding-block:clamp(64px,9vw,120px);text-align:center}
+.contact .kicker{justify-content:center;color:#a89c88}.contact .kicker::after{content:"";width:36px;height:1px;background:var(--gold)}
+.big{display:block;font:clamp(52px,12vw,170px)/.95 "Instrument Serif",serif;text-decoration:none;margin:24px 0;white-space:nowrap;letter-spacing:-.02em;transition:color .3s}
+.big:hover{color:#e7c98c}
+.contact p{color:#a89c88;max-width:30em;margin:0 auto 26px}
+.alt{display:inline-flex;gap:28px;flex-wrap:wrap;justify-content:center}.alt a{font-weight:700;text-decoration:none;border-bottom:1.5px solid var(--gold);padding-bottom:2px}
+footer{background:#0f0d0b;color:#7d725f;font-size:13px;padding-block:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.fab{display:none}
+@media(max-width:600px){.fab{display:flex;justify-content:center;position:fixed;left:14px;right:14px;bottom:14px;z-index:9;box-shadow:0 10px 30px #0008;border:1px solid var(--gold)}footer{padding-bottom:92px}}
+</style>
+<section class="pad contact" id="contact"><div class="wrap">
+  <div class="kicker">Réservez votre tranquillité</div>
+  <a class="big" href="tel:+33769460442">07 69 46 04 42</a>
+  <p>Un appel pour parler de votre logement : je vous propose une prestation adaptée et un devis.</p>
+  <div class="alt"><a href="tel:+33769460442">Appeler</a><a href="sms:+33769460442">Envoyer un SMS</a></div>
+</div></section>
+<footer class="pad"><span>© <span id="yr"></span> Nonomagie Pro · Conciergerie &amp; Ménage</span><span>Site réalisé par <a href="https://nkdigital.fr">NK Digital</a> · Photos : Unsplash</span></footer>
+<a class="go fab" href="tel:+33769460442">Appeler le 07 69 46 04 42 <span>→</span></a>
+
+<script>
+{
+  const words = ["Airbnb","Booking.com","Check-in","Check-out","Ménage professionnel","Linge inclus","Réassort","Sur mesure"];
+  document.getElementById("track").innerHTML = words.concat(words).map(w => `<span>${w}</span>`).join("");
+  const menu = [
+    ["Gestion complète","Formule complète","Vos locations courte durée gérées de A à Z, de l'annonce au départ des voyageurs."],
+    ["Ménage & préparation","Inclus","Nettoyage professionnel et mise en place du logement entre chaque séjour."],
+    ["Check-in / Check-out","Inclus","Accueil des voyageurs à l'arrivée, remise des clés et vérification au départ."],
+    ["Réservations","Airbnb & Booking","Calendrier, messages aux voyageurs et suivi de vos annonces."],
+    ["Réassort des consommables","Inclus","Café, thé, produits d'accueil : rien ne manque à vos hôtes."],
+    ["Linge de maison","Inclus","Draps, serviettes et linge de maison fournis et changés à chaque séjour."]
+  ];
+  document.getElementById("menu").innerHTML = menu.map(([t,g,p]) => `<li><h3>${t}</h3><span class="tag">${g}</span><p>${p}</p></li>`).join("");
+  document.getElementById("yr").textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
