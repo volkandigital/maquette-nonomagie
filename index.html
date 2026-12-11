@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nonomagie Pro</title>
-<meta name="claude:search" content="Site vitrine éditorial d'une conciergerie et d'un service de ménage pour locations courte durée sur Airbnb et Booking. Grand titre serif, photo de chambre avec une affichette de porte d'hôtel qui se balance, carte des prestations façon room service, formules en porte-clés d'hôtel et grand numéro de téléphone. Papier crème, encre noire, filets dorés.">
+<meta name="claude:search" content="Site vitrine éditorial d'une conciergerie et d'un service de ménage pour locations courte durée sur Airbnb et Booking. Grand titre serif, photo de chambre avec une affichette de porte d'hôtel qui se balance, carte des prestations façon room service, formules en porte-clés d’hôtel, options payantes (préparation couple, petit-déjeuner, arrivée anticipée) et grand numéro de téléphone. Papier crème, encre noire, filets dorés.">
 <meta name="description" content="Nonomagie Pro, conciergerie et ménage pour vos locations Airbnb et Booking. Ménage, check-in, réservations, linge inclus. 07 69 46 04 42.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Great+Vibes&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
@@ -38,7 +38,7 @@ a{color:inherit}a:focus-visible{outline:2px solid var(--gold);outline-offset:4px
 </style>
 <div class="pad"><div class="wrap top">
   <a class="brand" href="#top">Nonomagie <i>Pro</i></a>
-  <nav><a href="#carte">Prestations</a><a href="#formules">Formules</a><a href="#contact">Contact</a></nav>
+  <nav><a href="#carte">Prestations</a><a href="#formules">Formules</a><a href="#options">Options</a><a href="#contact">Contact</a></nav>
   <a class="tel" href="tel:+33769460442">07 69 46 04 42</a>
 </div></div>
 
@@ -146,6 +146,30 @@ a{color:inherit}a:focus-visible{outline:2px solid var(--gold);outline-offset:4px
     <div class="key"><div class="n">Clé n°2</div><h3>Gestion complète</h3><p>Je m'occupe de tout, vous profitez des revenus.</p>
       <ul><li>Réservations Airbnb &amp; Booking</li><li>Accueil et départ des voyageurs</li><li>Ménage pro et linge inclus</li><li>Café, thé, produits d'accueil</li></ul>
       <a class="devis" href="tel:+33769460442">Demander un devis</a></div>
+  </div>
+</div></section>
+
+<style>
+.options{padding-block:clamp(64px,9vw,120px) 0}
+.opt-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.opt-head p{max-width:26em;color:var(--soft);margin:0}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+.opt{border:1px solid var(--rule);padding:30px 26px 28px;position:relative;background:var(--paper)}
+.opt:first-child{background:#161310;color:#efe6d6;border-color:var(--gold)}
+.opt .tag{position:absolute;top:-13px;left:22px;background:var(--gold);color:#161310;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;white-space:nowrap}
+.opt h3{font-size:clamp(30px,3vw,38px);margin:8px 0 10px}
+.opt h3 i{color:var(--gold)}
+.opt p{margin:0;opacity:.78}
+.opt ul{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:6px;font-size:15px}
+.opt li::before{content:"— ";color:var(--gold)}
+@media(max-width:820px){.opts{grid-template-columns:1fr;gap:28px}}
+</style>
+<section class="pad options" id="options"><div class="wrap">
+  <div class="opt-head"><div><div class="kicker">Pour aller plus loin</div><h2>Options</h2></div><p>Des attentions en plus pour vos voyageurs, à ajouter à n'importe quel séjour. Options payantes, sur demande.</p></div>
+  <div class="opts">
+    <div class="opt"><span class="tag">Option payante</span><h3>Préparation <i>spéciale couple</i></h3><p>Pour un anniversaire, une demande ou un week-end en amoureux.</p><ul><li>Champagne au frais</li><li>Pétales de fleurs sur le lit</li><li>Mise en scène à l'arrivée</li></ul></div>
+    <div class="opt"><span class="tag">Option payante</span><h3>Petit-<i>déjeuner</i></h3><p>Vos voyageurs trouvent de quoi bien commencer la journée dès leur réveil.</p></div>
+    <div class="opt"><span class="tag">Option payante</span><h3>Arrivée <i>avant 16 h</i></h3><p>Accès au logement en avance, préparé et prêt plus tôt pour vos voyageurs.</p></div>
   </div>
 </div></section>
 
